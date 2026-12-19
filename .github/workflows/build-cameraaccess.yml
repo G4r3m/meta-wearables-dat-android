@@ -25,10 +25,10 @@ jobs:
         uses: android-actions/setup-android@v4
 
       - name: Install Android SDK 37
-  run: |
+    run: |
     sdkmanager "platforms;android-37.0"
     SDK_ROOT="${ANDROID_HOME:-$ANDROID_SDK_ROOT}"
-    ln -sfn "$SDK_ROOT/platforms/android-37.0" "$SDK_ROOT/platforms/android-37" "platforms;android-37"
+    ln -sfn "$SDK_ROOT/platforms/android-37.0" "$SDK_ROOT/platforms/android-37"
 
       - name: Configure Meta Developer Mode
         working-directory: samples/CameraAccess
